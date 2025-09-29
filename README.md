@@ -3,12 +3,12 @@
 This repository is a template for creating a basic development set-up for CHT2520.
 
 ## Create a GitHub account
-- First make sure you have GitHUb account. 
-  - Visit https://github.com/ and select 'Sign in'.
+- First make sure you have GitHub account. 
+  - Visit https://github.com/ and select 'Sign in' and then 'Create an account'.
   - Register using your university email account as you should eventually be able to upgrade to a Student Developer Pack.
 
 ## Getting started with Codespaces
-- To get started, click on the green button in the top-left that says 'Use this template' and then select 'Open in a codespace'.
+- To get started, click on the green button in the top-left on this repository that says 'Use this template' and then select 'Open in a codespace'.
 - It will probably take a few minutes to set-up the codespace.
 
 This codespace is where you will do all your practical work in the module. You will use separate codespaces for each of the assignments.
